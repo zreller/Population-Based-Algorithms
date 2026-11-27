@@ -2,9 +2,9 @@
 
 ## Note
 
--We are building off of the Neural Network Project ALOT for this 
--The first commit was copying all info over and checking to make sure the nums are the same
--Numbers are the same so we can now being on step 3
+- We are building off of the Neural Network Project ALOT for this 
+- The first commit was copying all info over and checking to make sure the nums are the same
+- Numbers are the same so we can now being on step 3
 
 ## 1. Setup & Planning
 
