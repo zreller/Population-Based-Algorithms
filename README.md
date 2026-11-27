@@ -2,7 +2,7 @@
 
 ## 1. Setup & Planning
 
-- Reuse the shared Project 3 repo (branch or new folder for P4)
+- Reuse the shared Project 3 repo (branch or new folder for P4)?
 - Pull the "best" feedforward architecture for each of the 6 datasets from Project 3 and save them in one config file
   - Hidden layers, nodes per layer, activation functions
 - Confirm the 5×2 CV fold seeds/splits from Project 3 are saved
