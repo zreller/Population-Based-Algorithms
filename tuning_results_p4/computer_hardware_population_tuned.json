@@ -1,0 +1,50 @@
+{
+  "dataset": "computer_hardware",
+  "task": "regression",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 16,
+    "n_hidden2": 8,
+    "hidden_activation": "tanh"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 0.5655942897049022,
+      "mean_score": 3624.7721253383384,
+      "trial": 22,
+      "params": {
+        "population_size": 50,
+        "crossover_rate": 0.9706,
+        "mutation_rate": 0.0357,
+        "mutation_scale": 0.05
+      }
+    },
+    "de": {
+      "mean_val_loss": 0.624489451187783,
+      "mean_score": 4341.986258888132,
+      "trial": 11,
+      "params": {
+        "population_size": 50,
+        "scaling_factor": 0.9886,
+        "crossover_probability": 0.2687
+      }
+    },
+    "pso": {
+      "mean_val_loss": 0.534198205681237,
+      "mean_score": 3579.9938716892275,
+      "trial": 12,
+      "params": {
+        "population_size": 100,
+        "inertia": 0.5753,
+        "cognitive": 1.0166,
+        "social": 0.5712
+      }
+    }
+  }
+}

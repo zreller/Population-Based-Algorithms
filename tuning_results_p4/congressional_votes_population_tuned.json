@@ -1,0 +1,50 @@
+{
+  "dataset": "congressional_votes",
+  "task": "classification",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 16,
+    "n_hidden2": 8,
+    "hidden_activation": "tanh"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 0.13991186006636058,
+      "mean_score": 0.9771405919661733,
+      "trial": 24,
+      "params": {
+        "population_size": 20,
+        "crossover_rate": 0.8222,
+        "mutation_rate": 0.19778,
+        "mutation_scale": 0.5
+      }
+    },
+    "de": {
+      "mean_val_loss": 0.125888645360706,
+      "mean_score": 0.9540169133192389,
+      "trial": 20,
+      "params": {
+        "population_size": 100,
+        "scaling_factor": 0.3973,
+        "crossover_probability": 0.3086
+      }
+    },
+    "pso": {
+      "mean_val_loss": 0.26556662145411397,
+      "mean_score": 0.9595665961945031,
+      "trial": 4,
+      "params": {
+        "population_size": 20,
+        "inertia": 0.8588,
+        "cognitive": 2.0237,
+        "social": 2.2098
+      }
+    }
+  }
+}

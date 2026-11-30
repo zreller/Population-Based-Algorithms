@@ -1,0 +1,50 @@
+{
+  "dataset": "breast_cancer",
+  "task": "classification",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 32,
+    "n_hidden2": 4,
+    "hidden_activation": "sigmoid"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 0.15730592368862703,
+      "mean_score": 0.9750000000000001,
+      "trial": 10,
+      "params": {
+        "population_size": 20,
+        "crossover_rate": 0.6523,
+        "mutation_rate": 0.01514,
+        "mutation_scale": 0.05
+      }
+    },
+    "de": {
+      "mean_val_loss": 0.10875013984068456,
+      "mean_score": 0.9785714285714286,
+      "trial": 27,
+      "params": {
+        "population_size": 50,
+        "scaling_factor": 0.459,
+        "crossover_probability": 0.3355
+      }
+    },
+    "pso": {
+      "mean_val_loss": 0.13375120176170627,
+      "mean_score": 0.9750000000000001,
+      "trial": 10,
+      "params": {
+        "population_size": 20,
+        "inertia": 0.4328,
+        "cognitive": 0.8796,
+        "social": 1.5497
+      }
+    }
+  }
+}

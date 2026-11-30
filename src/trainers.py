@@ -133,6 +133,10 @@ def train_with_method(method, fold, architecture, params, split_seed, algo_seed)
     if method == "ga":
         from genetic_algorithm import train_ga
         return train_ga(fold, architecture, params, split_seed, algo_seed, **budget)
-    if method in ("de", "pso"):
-        raise NotImplementedError(f"'{method}' is added in Parts 6-7")
+    if method == "de":
+        from differential_evolution import train_de
+        return train_de(fold, architecture, params, split_seed, algo_seed, **budget)
+    if method == "pso":
+        from particle_swarm import train_pso
+        return train_pso(fold, architecture, params, split_seed, algo_seed, **budget)
     raise ValueError(f"Unknown method '{method}'. Choose from {METHODS}")

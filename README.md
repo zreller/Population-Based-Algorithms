@@ -5,6 +5,10 @@
 - We are building off of the Neural Network Project ALOT for this 
 - The first commit was copying all info over and checking to make sure the nums are the same
 - Numbers are the same so we can now being on step 3
+- Parts 6-8 done: `src/differential_evolution.py`, `src/particle_swarm.py`, `src/tune_population.py`
+  - Checks: `python src/test_part6_7.py` (run from the project folder)
+  - Tuned GA/DE/PSO settings are in `tuning_results_p4/` (30 random configs per method per dataset)
+  - Re-run tuning: `OMP_NUM_THREADS=1 python src/tune_population.py` (single-threaded numpy is much faster here)
 
 ## 1. Setup & Planning
 

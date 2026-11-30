@@ -1,0 +1,50 @@
+{
+  "dataset": "car",
+  "task": "classification",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 8,
+    "n_hidden2": 4,
+    "hidden_activation": "tanh"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 0.41371770399783153,
+      "mean_score": 0.8438861166607179,
+      "trial": 14,
+      "params": {
+        "population_size": 100,
+        "crossover_rate": 0.6329,
+        "mutation_rate": 0.00951,
+        "mutation_scale": 0.3
+      }
+    },
+    "de": {
+      "mean_val_loss": 0.6077928833312625,
+      "mean_score": 0.7717973038954377,
+      "trial": 16,
+      "params": {
+        "population_size": 50,
+        "scaling_factor": 0.3584,
+        "crossover_probability": 0.7631
+      }
+    },
+    "pso": {
+      "mean_val_loss": 0.5248500945306046,
+      "mean_score": 0.8006249681316084,
+      "trial": 25,
+      "params": {
+        "population_size": 20,
+        "inertia": 0.8011,
+        "cognitive": 1.7174,
+        "social": 1.0298
+      }
+    }
+  }
+}

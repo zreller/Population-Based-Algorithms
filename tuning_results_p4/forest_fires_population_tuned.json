@@ -1,0 +1,50 @@
+{
+  "dataset": "forest_fires",
+  "task": "regression",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 4,
+    "n_hidden2": 4,
+    "hidden_activation": "sigmoid"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 1.0958507810331948,
+      "mean_score": 1.9197344743769729,
+      "trial": 8,
+      "params": {
+        "population_size": 20,
+        "crossover_rate": 0.6846,
+        "mutation_rate": 0.11119,
+        "mutation_scale": 0.5
+      }
+    },
+    "de": {
+      "mean_val_loss": 1.0396184469188292,
+      "mean_score": 1.8275330576175226,
+      "trial": 15,
+      "params": {
+        "population_size": 100,
+        "scaling_factor": 0.9411,
+        "crossover_probability": 0.3025
+      }
+    },
+    "pso": {
+      "mean_val_loss": 1.0988610066495674,
+      "mean_score": 1.9352137100309448,
+      "trial": 14,
+      "params": {
+        "population_size": 20,
+        "inertia": 0.7672,
+        "cognitive": 2.2735,
+        "social": 2.4968
+      }
+    }
+  }
+}

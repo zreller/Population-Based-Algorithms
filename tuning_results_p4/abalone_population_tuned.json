@@ -1,0 +1,50 @@
+{
+  "dataset": "abalone",
+  "task": "regression",
+  "seed": 447,
+  "trials": 30,
+  "inner_repeats": 2,
+  "architecture": {
+    "n_hidden1": 16,
+    "n_hidden2": 4,
+    "hidden_activation": "tanh"
+  },
+  "budget": {
+    "max_evaluations": 20000,
+    "patience": 50
+  },
+  "best": {
+    "ga": {
+      "mean_val_loss": 0.45305073404794627,
+      "mean_score": 4.776784838838358,
+      "trial": 25,
+      "params": {
+        "population_size": 100,
+        "crossover_rate": 0.5884,
+        "mutation_rate": 0.03959,
+        "mutation_scale": 0.05
+      }
+    },
+    "de": {
+      "mean_val_loss": 0.4886614828894429,
+      "mean_score": 5.152337583278155,
+      "trial": 20,
+      "params": {
+        "population_size": 20,
+        "scaling_factor": 0.4355,
+        "crossover_probability": 0.9021
+      }
+    },
+    "pso": {
+      "mean_val_loss": 0.46298685413382257,
+      "mean_score": 4.884543726646007,
+      "trial": 19,
+      "params": {
+        "population_size": 100,
+        "inertia": 0.6164,
+        "cognitive": 2.1642,
+        "social": 0.8306
+      }
+    }
+  }
+}
