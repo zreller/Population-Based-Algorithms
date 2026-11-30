@@ -17,7 +17,7 @@ from neural_network import forward_pass
 
 def network_layout(template):
     """[(n_inputs, n_outputs, activation), ...] for each layer in the network"""
-    return [(layer["W"].shape[0], layer["W"].shape[1], layer["activation"]) for layer in template["layers"]]
+    return [(layer["W"].shape[0], layer["W"].shape[1], layer["activation"]) for layer in template]
 
 def count_weights(template):
     """Length of the weight vector: every weight plus every bias."""
@@ -25,14 +25,14 @@ def count_weights(template):
 
 def network_to_vector(network):
     """Concatenate each layer's W (row by row) and then its b into one 1-D vector."""
-    return np.concatenate([np.concatenate([layer["W"].ravel(), layer["b"]]) for layer in network["layers"]])
+    return np.concatenate([np.concatenate([layer["W"].ravel(), layer["b"]]) for layer in network])
 
-def vector_to_network(template, vector):
+def vector_to_network(vector, template):
     """Inverse of network_to_vector: slice a vector back into a network shaped like template.
     
     The result works w/ every func from last project
     """
-    vector = np.asarray(vector, dtype=np.float)
+    vector = np.asarray(vector, dtype=float)
     if vector.size != count_weights(template):
         raise ValueError(f"Vector has {vector.size} values, network needs {count_weights(template)}")
     network, start = [], 0
@@ -99,7 +99,7 @@ def _activate(z, name):
         shifted = z - z.max(axis=-1, keepdims=True)
         exp_z = np.exp(shifted)
         return exp_z / exp_z.sum(axis=-1, keepdims=True)
-    return ValueError(f"Unknown activation '{name}'")
+    raise ValueError(f"Unknown activation '{name}'")
 
 def predict_population(population, template, X):
     """Ouputs of every network in the population at once, shape (P, n_rows, n_outputs)"""
@@ -166,8 +166,8 @@ class ConvergenceLogger:
     def __init__(self, fitness, X_val=None, Y_val=None, patience=None, min_delta= 1e-6):
         self.fitness, self.X_val, self.Y_val = fitness, X_val, Y_val
         self.patience, self.min_delta = patience, min_delta
-        self.history = {"evaluations": [], "train_loss": [], "main_train_loss": [], 
-                        "val_loss": [], "best_epoch": [], "diverged": False}
+        self.history = {"evaluations": [], "train_loss": [], "mean_train_loss": [], 
+                        "val_loss": [], "best_epoch": 0, "diverged": False}
         self.best_vector, self.best_monitored = None, np.inf
         self.generations_without_improvement = 0
 
