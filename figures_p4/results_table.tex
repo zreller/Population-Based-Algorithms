@@ -1,0 +1,30 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering
+\small
+\caption{Test performance over the 10 folds of $5\times2$ cross-validation (mean $\pm$ standard deviation). Best mean per row in bold. MSE is in the target's original units.}
+\label{tab:results}
+\begin{tabular}{llcccc}
+\toprule
+Data set & Metric & Backprop & GA & DE & PSO \\
+\midrule
+Breast Cancer & Accuracy & 0.962 $\pm$ 0.010 & \textbf{0.963 $\pm$ 0.010} & 0.954 $\pm$ 0.011 & 0.957 $\pm$ 0.018 \\
+ & Macro F1 & 0.958 $\pm$ 0.012 & \textbf{0.959 $\pm$ 0.011} & 0.950 $\pm$ 0.012 & 0.952 $\pm$ 0.020 \\
+\midrule
+Car Evaluation & Accuracy & \textbf{0.947 $\pm$ 0.019} & 0.898 $\pm$ 0.020 & 0.831 $\pm$ 0.034 & 0.870 $\pm$ 0.017 \\
+ & Macro F1 & \textbf{0.847 $\pm$ 0.110} & 0.673 $\pm$ 0.066 & 0.450 $\pm$ 0.070 & 0.521 $\pm$ 0.084 \\
+\midrule
+Congressional Vote & Accuracy & \textbf{0.940 $\pm$ 0.022} & 0.921 $\pm$ 0.021 & 0.916 $\pm$ 0.035 & 0.918 $\pm$ 0.032 \\
+ & Macro F1 & \textbf{0.937 $\pm$ 0.022} & 0.917 $\pm$ 0.022 & 0.912 $\pm$ 0.038 & 0.913 $\pm$ 0.034 \\
+\midrule
+Abalone & MSE & \textbf{4.521 $\pm$ 0.225} & 4.661 $\pm$ 0.245 & 5.308 $\pm$ 0.868 & 4.585 $\pm$ 0.262 \\
+ & $R^2$ & \textbf{0.562 $\pm$ 0.014} & 0.549 $\pm$ 0.016 & 0.486 $\pm$ 0.083 & 0.556 $\pm$ 0.019 \\
+\midrule
+Computer Hardware & MSE & 15084.5 $\pm$ 7472.0 & \textbf{11269.2 $\pm$ 5956.3} & 17616.0 $\pm$ 6266.9 & 14080.6 $\pm$ 8432.8 \\
+ & $R^2$ & 0.490 $\pm$ 0.193 & \textbf{0.618 $\pm$ 0.174} & 0.413 $\pm$ 0.106 & 0.536 $\pm$ 0.206 \\
+\midrule
+Forest Fires & MSE & 2.121 $\pm$ 0.202 & 2.136 $\pm$ 0.277 & 2.096 $\pm$ 0.130 & \textbf{2.072 $\pm$ 0.177} \\
+ & $R^2$ & -0.069 $\pm$ 0.062 & -0.073 $\pm$ 0.074 & -0.058 $\pm$ 0.041 & \textbf{-0.045 $\pm$ 0.050} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{$p$-values of the $5\times2$ cv $F$ test on test loss for each pair of methods. Bold: significant at $\alpha = 0.05$, with the lower-loss method in parentheses.}
+\label{tab:significance}
+\begin{tabular}{lcccccc}
+\toprule
+Data set & Backprop--GA & Backprop--DE & Backprop--PSO & GA--DE & GA--PSO & DE--PSO \\
+\midrule
+Breast Cancer & 0.448 & 0.249 & 0.482 & 0.305 & 0.553 & 0.414 \\
+Car Evaluation & 0.094 & \textbf{0.004} (Backprop) & \textbf{0.050} (Backprop) & \textbf{0.022} (GA) & 0.307 & 0.257 \\
+Congressional Vote & 0.481 & 0.361 & 0.242 & 0.681 & 0.719 & 0.259 \\
+Abalone & 0.261 & 0.363 & 0.630 & 0.407 & 0.602 & 0.323 \\
+Computer Hardware & 0.587 & 0.667 & 0.618 & 0.262 & 0.563 & 0.488 \\
+Forest Fires & 0.447 & 0.541 & 0.079 & 0.690 & 0.597 & 0.682 \\
+\bottomrule
+\end{tabular}
+\end{table}
